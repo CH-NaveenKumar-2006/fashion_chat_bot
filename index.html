@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fashion Chatbot - Your Style Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <h1>Fashion Bot 🤖👗</h1>
+            <button id="clear-chat-button" class="clear-chat-button" title="Clear Chat">🗑️</button>
+        </header>
+        
+        <main class="chat-messages" id="chat-messages" role="log" aria-live="polite">
+            <article class="message bot-message" role="status">
+                <p>Hello! I'm your AI Fashion Assistant. Tell me what kind of outfit you're looking for!</p>
+            </article>
+        </main>
+        
+        <div class="image-display-area" id="image-display-area"></div>
+        
+        <form class="chat-input-area" id="chat-form">
+            <input 
+                type="text" 
+                id="user-input" 
+                placeholder="Describe your dream outfit (e.g., 'red party dress for Diwali')..." 
+                autocomplete="off"
+                maxlength="1000"
+                aria-label="Type your fashion query here"
+            >
+            <button type="submit" id="send-button" aria-label="Send message">Send 🚀</button>
+        </form>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
